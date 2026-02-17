@@ -106,13 +106,13 @@ const string EXAMPLE_3 = "<image width=\"400px\" height=\"250px\" padding=\"10px
    CHECK(getImageWidth(EXAMPLE_3) == 400);
  }
 
-// TEST_CASE("Testing getImageHeight")
-// {
-//   cout << "4: getImageHeight" << endl;
-//   CHECK(getImageHeight(EXAMPLE_1) == 200);
-//   CHECK(getImageHeight(EXAMPLE_2) == 400);
-//   CHECK(getImageHeight(EXAMPLE_3) == 250);
-// }
+ TEST_CASE("Testing getImageHeight")
+ {
+   cout << "4: getImageHeight" << endl;
+   CHECK(getImageHeight(EXAMPLE_1) == 200);
+   CHECK(getImageHeight(EXAMPLE_2) == 400);
+   CHECK(getImageHeight(EXAMPLE_3) == 250);
+ }
 
 // TEST_CASE("Testing getVerticalPadding")
 // {
