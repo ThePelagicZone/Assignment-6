@@ -52,21 +52,22 @@ int getImageWidth(string tag) {
 }
 
 int getImageHeight(string tag){
-  string key = "padding=\"";
-  size_t startPos = tag.find(key);
-
-  if (startPos == string::npos) {
-    return 0;
-  }
-
-  startPos += key.length();
-  size_t endPos = tag.find("px",startPos);
-  string val = tag.substr(startPos, endPos - startPos);
-  return stoi(val);
+  
 }
 
-// int getVerticalPadding(string tag)
+int getVerticalPadding(string tag) {
+  string key = "padding=\"";
+    size_t startPos = tag.find(key);
 
+    if (startPos == string::npos) {
+      return 0;
+    }
+
+    startPos += key.length();
+    size_t endPos = tag.find("px",startPos);
+    string val = tag.substr(startPos, endPos - startPos);
+    return stoi(val);
+}
 // int getHorizontalPadding(string tag)
 
 //-----------------------------------------------------------------------------------
