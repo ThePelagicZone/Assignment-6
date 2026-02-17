@@ -75,7 +75,26 @@ int getVerticalPadding(string tag) {
 }
 int getHorizontalPadding(string tag) {
   string key = "padding=\"";
-  size_t
+  size_t startPos = tag.find(key);
+
+  if (startPos == string :: npos) {
+    return 0;
+  }
+
+  startPos += key.length();
+  size_t firstPx = tag.find("px",startPos);
+  size_t closingq = tag.find("\"",startPos);
+
+  size_t secondPx = tag.find("px",firstPx + 2);
+
+  if (secondPx != string :: npos && secondPx < closingq) {
+    size_t spacePos = tag.find (" ",firstPx);
+    string val = tag.substr(spacePos + 1,secondPx - (spacePos + 1));
+    return stoi(val);
+  } else {
+    string val = tag.substr(startPos, firstPx - startPos);
+    return stoi(val);
+  }
 }
 
 //-----------------------------------------------------------------------------------
@@ -131,10 +150,10 @@ const string EXAMPLE_3 = "<image width=\"400px\" height=\"250px\" padding=\"10px
    CHECK(getVerticalPadding(EXAMPLE_3) == 10);
  }
 
-// TEST_CASE("Testing getHorizontalPadding")
-// {
-//   cout << "6: getHorizontalPadding" << endl;
-//   CHECK(getHorizontalPadding(EXAMPLE_1) == 0);
-//   CHECK(getHorizontalPadding(EXAMPLE_2) == 10);
-//   CHECK(getHorizontalPadding(EXAMPLE_3) == 5);
-// }
+ TEST_CASE("Testing getHorizontalPadding")
+ {
+   cout << "6: getHorizontalPadding" << endl;
+   CHECK(getHorizontalPadding(EXAMPLE_1) == 0);
+   CHECK(getHorizontalPadding(EXAMPLE_2) == 10);
+   CHECK(getHorizontalPadding(EXAMPLE_3) == 5);
+ }
