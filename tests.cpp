@@ -51,7 +51,17 @@ int getImageWidth(string tag) {
   return stoi(widthStr);
 }
 
-int getImageHeight(string tag)
+int getImageHeight(string tag){
+  string key = "padding=\"";
+  size_t startPos = tag.find(key);
+
+  if (startPos == string::npos) {
+    return 0;
+  }
+
+  startPos += key.length();
+  size_t endPos = tag.find("px",startPos)
+}
 
 // int getVerticalPadding(string tag)
 
