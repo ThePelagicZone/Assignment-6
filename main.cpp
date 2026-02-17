@@ -99,6 +99,13 @@ int main()
     cout << "Tag:" << tag << endl;
     
     string raw = getImageSource(tag);
-    string cleanSource = underscoresToSpaces(rawSource);
+    string cleanSource = underscoresToSpaces(raw);
+
+    int width = getImageWidth(tag);
+    int height = getImageHeight(tag);
+    int vPadding = getVerticalPadding(tag);
+    int hPadding = getHorizontalPadding(tag);
+
+    
 }
 
