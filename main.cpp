@@ -98,6 +98,6 @@ int main()
 
     cout << "Tag:" << tag << endl;
     
-    string raw = getImageSource
+    string raw = getImageSource(tag)
 }
 
