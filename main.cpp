@@ -98,6 +98,7 @@ int main()
 
     cout << "Tag:" << tag << endl;
     
-    string raw = getImageSource(tag)
+    string raw = getImageSource(tag);
+    string cleanSource = underscoresToSpaces(rawSource);
 }
 
