@@ -46,6 +46,8 @@ int getImageWidth(string tag) {
   string key = "width=\"";
   size_t startPos = tag.find(key) + key.length();
   size_t endPos = tag.find("px\"",startPos);
+
+  string widthStr = tag.substr(startPos,)
 }
 
 // int getImageHeight(string tag)
