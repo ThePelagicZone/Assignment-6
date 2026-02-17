@@ -39,9 +39,14 @@ string underscoresToSpaces(string str) {
       result[i] = ' ';
     }
   }
+  return result;
 }
 
-// int getImageWidth(string tag)
+int getImageWidth(string tag) {
+  string key = "width=\"";
+  size_t startPos = tag.find(key) + key.length();
+  size_t endPos = tag.find("px\"",startPos);
+}
 
 // int getImageHeight(string tag)
 
