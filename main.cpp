@@ -106,6 +106,7 @@ int main()
     int vPadding = getVerticalPadding(tag);
     int hPadding = getHorizontalPadding(tag);
 
-    
+    int finalWidth = width + (2 * hPadding);
+    int finalHeight
 }
 
