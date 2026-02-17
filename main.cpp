@@ -99,7 +99,7 @@ int main()
     cout << "Tag:" << tag << endl;
     
     string raw = getImageSource(tag);
-    string cleanSource = underscoresToSpaces(raw);
+    string clean = underscoresToSpaces(raw);
 
     int width = getImageWidth(tag);
     int height = getImageHeight(tag);
@@ -107,6 +107,9 @@ int main()
     int hPadding = getHorizontalPadding(tag);
 
     int finalWidth = width + (2 * hPadding);
-    int finalHeight
+    int finalHeight = height + (2 * vPadding);
+
+    cout << "Filename: " << rawSource << " (" << clean << ")" << endl;
+    cout << "Width: " << 
 }
 
