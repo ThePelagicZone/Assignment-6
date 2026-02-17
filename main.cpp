@@ -115,5 +115,7 @@ int main()
     cout << "Vertical Padding: " << vPadding << endl;
     cout << " Horizontal Padding: " << hPadding << endl;
     cout << "Fina; Dimensions: " << finalWidth << "x" << finalHeight << endl;
+
+    return 0;
 }
 
