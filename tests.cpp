@@ -52,7 +52,7 @@ int getImageWidth(string tag) {
 }
 
 int getImageHeight(string tag){
-  string key = "height\"";
+  string key = "height=\"";
   size_t startPos = tag.find(key) + key.length();
   size_t endPos = tag.find("px",startPos);
 
@@ -73,7 +73,7 @@ int getVerticalPadding(string tag) {
     string val = tag.substr(startPos, endPos - startPos);
     return stoi(val);
 }
-// int getHorizontalPadding(string tag)
+int getHorizontalPadding(string tag)
 
 //-----------------------------------------------------------------------------------
 // Testing code
