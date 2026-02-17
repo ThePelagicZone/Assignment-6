@@ -56,7 +56,8 @@ int getImageHeight(string tag){
   size_t startPos = tag.find(key) + key.length();
   size_t endPos = tag.find("px\"",startPos);
 
-  string heightStr - tag.substr(startPos,)
+  string heightStr - tag.substr(startPos,endPos - startPos);
+  return stoi(heightStr);
 }
 
 int getVerticalPadding(string tag) {
