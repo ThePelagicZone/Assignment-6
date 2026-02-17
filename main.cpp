@@ -109,7 +109,11 @@ int main()
     int finalWidth = width + (2 * hPadding);
     int finalHeight = height + (2 * vPadding);
 
-    cout << "Filename: " << rawSource << " (" << clean << ")" << endl;
-    cout << "Width: " << 
+    cout << "Filename: " << raw << " (" << clean << ")" << endl;
+    cout << "Width: " << width << endl; 
+    cout << "Height: " << height << endl;
+    cout << "Vertical Padding: " << vPadding << endl;
+    cout << " Horizontal Padding: " << hPadding << endl;
+    cout << "Fina; Dimensions: " << finalWidth << "x" << finalHeight << endl;
 }
 
