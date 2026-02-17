@@ -73,7 +73,9 @@ int getVerticalPadding(string tag) {
     string val = tag.substr(startPos, endPos - startPos);
     return stoi(val);
 }
-int getHorizontalPadding(string tag)
+int getHorizontalPadding(string tag) {
+  string 
+}
 
 //-----------------------------------------------------------------------------------
 // Testing code
