@@ -97,7 +97,7 @@ int main()
     // <image width="400px" height="250px" padding="10px 5px" source="little_red_snake.mpeg">
 
     cout << "Tag:" << tag << endl;
-    // Add your code here to print out information about the tag
-
+    
+    string raw = getImageSource
 }
 
