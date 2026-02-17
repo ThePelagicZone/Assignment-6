@@ -51,7 +51,7 @@ int getImageWidth(string tag) {
   return stoi(widthStr);
 }
 
-// int getImageHeight(string tag)
+int getImageHeight(string tag)
 
 // int getVerticalPadding(string tag)
 
