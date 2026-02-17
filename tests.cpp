@@ -33,7 +33,12 @@ string getImageSource(string tag) {
   return tag.substr(startPos,endPos - startPos);
 }
 string underscoresToSpaces(string str) {
-  
+  string result = str;
+  for (int i =0; i < result.length(); i++) {
+    if (result[i] == '_') {
+      result[i] = ' ';
+    }
+  }
 }
 
 // int getImageWidth(string tag)
