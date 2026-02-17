@@ -32,7 +32,9 @@ string getImageSource(string tag) {
 
   return tag.substr(startPos,endPos - startPos);
 }
-// string underscoresToSpaces(string str)
+string underscoresToSpaces(string str) {
+  
+}
 
 // int getImageWidth(string tag)
 
