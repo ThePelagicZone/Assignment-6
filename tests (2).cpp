@@ -27,6 +27,11 @@ using namespace std;
 string getImageSource(string tag) {
   string key = "source=\"";
   size_t startPos = tag.find(key) + key.length();
+
+  size_t endPos = tag.find ("\"",startPos);
+
+  return tag.substr(startPos,endPos - startPos);
+}
 // string underscoresToSpaces(string str)
 
 // int getImageWidth(string tag)
