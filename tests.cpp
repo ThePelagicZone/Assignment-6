@@ -48,7 +48,7 @@ int getImageWidth(string tag) {
   size_t endPos = tag.find("px\"",startPos);
 
   string widthStr = tag.substr(startPos,endPos - startPos);
-  return 
+  return stoi(widthStr);
 }
 
 // int getImageHeight(string tag)
@@ -86,13 +86,13 @@ const string EXAMPLE_3 = "<image width=\"400px\" height=\"250px\" padding=\"10px
          == "little red snake.mpeg");
  }
 
-// TEST_CASE("Testing getImageWidth")
-// {
-//   cout << "3: getImageWidth" << endl;
-//   CHECK(getImageWidth(EXAMPLE_1) == 100);
-//   CHECK(getImageWidth(EXAMPLE_2) == 300);
-//   CHECK(getImageWidth(EXAMPLE_3) == 400);
-// }
+ TEST_CASE("Testing getImageWidth")
+ {
+   cout << "3: getImageWidth" << endl;
+   CHECK(getImageWidth(EXAMPLE_1) == 100);
+   CHECK(getImageWidth(EXAMPLE_2) == 300);
+   CHECK(getImageWidth(EXAMPLE_3) == 400);
+ }
 
 // TEST_CASE("Testing getImageHeight")
 // {
