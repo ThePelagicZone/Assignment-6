@@ -52,7 +52,8 @@ int getImageWidth(string tag) {
 }
 
 int getImageHeight(string tag){
-  
+  string key = "height\"";
+  size_t startPos
 }
 
 int getVerticalPadding(string tag) {
