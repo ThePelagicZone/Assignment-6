@@ -69,14 +69,14 @@ const string EXAMPLE_3 = "<image width=\"400px\" height=\"250px\" padding=\"10px
    CHECK(getImageSource(EXAMPLE_3) == "little_red_snake.mpeg");
  }
 
-// TEST_CASE("Testing underscoresToSpaces")
-// {
-//   cout << "2: underscoresToSpaces" << endl;
-//   CHECK(underscoresToSpaces("puppy.jpg") == "puppy.jpg");
-//   CHECK(underscoresToSpaces("cat_pounce.gif") == "cat pounce.gif");
-//   CHECK(underscoresToSpaces("little_red_snake.mpeg")
-//         == "little red snake.mpeg");
-// }
+ TEST_CASE("Testing underscoresToSpaces")
+ {
+   cout << "2: underscoresToSpaces" << endl;
+   CHECK(underscoresToSpaces("puppy.jpg") == "puppy.jpg");
+   CHECK(underscoresToSpaces("cat_pounce.gif") == "cat pounce.gif");
+   CHECK(underscoresToSpaces("little_red_snake.mpeg")
+         == "little red snake.mpeg");
+ }
 
 // TEST_CASE("Testing getImageWidth")
 // {
